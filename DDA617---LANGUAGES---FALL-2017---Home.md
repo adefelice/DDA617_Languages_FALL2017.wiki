@@ -1,1 +1,1 @@
-## ### ## # Welcome to our home page for (DDA617) Languages (FALL2017) 
+Welcome to our home page for (DDA617) Languages (FALL2017) 
