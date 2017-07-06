@@ -5,8 +5,8 @@
 Read and do the exercises in the following chapters. Code along in Processing-- do not just read the book!
 
 In "Learning Processing" by Daniel Shiffman (Second Edition, 2015):
-Chapter 5: Conditionals (Pages 67-91)
-Chapter 6: Loops (Pages 93-113)
+* Chapter 5: Conditionals (Pages 67-91)
+* Chapter 6: Loops (Pages 93-113)
 
 **Short Study #3: Uncertain Patterns**
 
