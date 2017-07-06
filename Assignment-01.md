@@ -1,4 +1,4 @@
-**## #Assignment: Week #1 (8/30)**
+Assignment: Week #1 (8/30)
 
 **Readings**:
 
