@@ -7,7 +7,7 @@ Revise proposals as needed, on your Wiki by Sunday, November 12
 **Complete Demo #1**
 * Present a first demo of your final project in progress.
 * Be prepared to discuss your project concept and to show a working prototype of the project, with a basic interactive system in place.
-*** Due for next Wednesday, November 16.**
+*** Due for next Wednesday, November 15.**
 
 ## **Who Inspires You?**
 
