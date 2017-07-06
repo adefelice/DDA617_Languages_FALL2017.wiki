@@ -23,6 +23,7 @@ The drawing must include the following:
 * Use of at least two of these event functions: keyPressed(), mousePressed(), mouseMoved(), mouseDragged() *
 * Attention to visual detail
 * Include as a comment at the top of your sketch: your name, title, any instructions for the user
+
 *Read about mouseMoved() and mouseDragged() in Processing Reference
 
 Due by the beginning of our next class.
