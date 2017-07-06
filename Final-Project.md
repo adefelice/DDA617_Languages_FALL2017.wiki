@@ -17,7 +17,7 @@ We are accepting works in any code-driven media (image, video, sound, augmented 
 **Technical note:**
 As previously discussed, these projects should build off of and advance the tools and techniques learned in class. Add one or two new components into the mix (such as working with a new sensor or hardware controller, exploring a particular data input, integrating a Processing library we have not used). But do not overwhelm yourself with too many new things! Scope the challenge appropriately! Prioritize concept over overwhelming technical complexity.
 
-## **To include in your proposal:**
+## ## **To include in your proposal:**
 * Brief description of the concept and experience.
 * What is the media (interactive sculpture, interactive drawing, musical instrument, interactive video, etc.)?
 * What does it look like? How will it be exhibited?
@@ -30,22 +30,22 @@ As previously discussed, these projects should build off of and advance the tool
 
 Add proposals to GitHub as a new page called "final project proposal."
 
-**Final Portfolios**
+## **Final Portfolios**
 
 * Revisions to past assignments will be accepted until November 30.
 * Do not delete/replace any of the assignments, but add changes as comments.
 
-**Final Project Documentation**
+## **Final Project Documentation**
 * Create a new page on your GitHub Wiki for documenting your final project, called "Final Project Documentation".
 
-**Include the following:**
+## **Include the following:**
 * A description of the project.
 * How to use it (directions, controls).
 * A link to the code.
 * Image documentation: screen shots, still images, sound, and/or video (depending on the type of project). Ideally, you will show documentation of others interacting with the project.
 * Evaluation: During the final exhibition, did people interact with your project as expected? What changes and additions would you make to the project, if you were to work on it further?
 
-**Important dates:**
+## **Important dates:**
 * November 8: proposal due
 * November 12: revised proposal due, after feedback
 * November 15: demo #1 (present project progress)
