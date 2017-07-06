@@ -37,12 +37,12 @@ In Processing, create an interactive artwork using text and/or image, inspired b
 * Be prepared to discuss the overall concept and plan for your midterm project.
 * Create a sketch by hand (not in Processing) of the interactive structure.
 
-**Work in progress due 10/5:**
+**Work in progress due 10/4:**
 * Create a sketch in Processing demonstrating the basic interactive structure and logic of your project. For example, if you are working with a CYOA model, I should see a sketch showing user input with branching conditionals, showing the basic user navigation of your project.
 * Content is not needed at this stage-- you may substitute simple shapes, text, or simply print to the console.
 * These sketches must work! Please push to GitHub with file name "midterm_WIP_yourName"
 
-**Completed midterm projects are due on 10/12.**
+**Completed midterm projects are due on 10/11.**
 
-Your first show review is also due on 10/12.
+Your first show review is also due on 10/11.
 See assignment 1 for details. Post the review as a new page on your Wiki.
