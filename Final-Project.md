@@ -17,7 +17,7 @@ We are accepting works in any code-driven media (image, video, sound, augmented 
 **Technical note:**
 As previously discussed, these projects should build off of and advance the tools and techniques learned in class. Add one or two new components into the mix (such as working with a new sensor or hardware controller, exploring a particular data input, integrating a Processing library we have not used). But do not overwhelm yourself with too many new things! Scope the challenge appropriately! Prioritize concept over overwhelming technical complexity.
 
-## ## **To include in your proposal:**
+## **To include in your proposal:**
 * Brief description of the concept and experience.
 * What is the media (interactive sculpture, interactive drawing, musical instrument, interactive video, etc.)?
 * What does it look like? How will it be exhibited?
