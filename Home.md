@@ -12,20 +12,20 @@ Things to See.
 
 Assignments:
 
-Week 1 (8/30)
-Week 2 (9/6)
-Week 3 (9/13)
-Week 4 (9/20)
-Week 5 (9/27)
-Week 6 (10/4)--> See Week 5
-Week 7 (10/11)
-Week 8 (10/18)
-Week 9 (10/25)
-Week 10 (11/1) In Class
-Week 10 (11/8)
-Week 11 (11/15)
-Final Project
-Week 12 (11/22) In Class
-Week 13 (11/29)
-Week 14 (12/6)
-Week 15 (12/13)
+* Week 1 (8/30)
+* Week 2 (9/6)
+* Week 3 (9/13)
+* Week 4 (9/20)
+* Week 5 (9/27)
+* Week 6 (10/4)--> See Week 5
+* Week 7 (10/11)
+* Week 8 (10/18)
+* Week 9 (10/25)
+* Week 10 (11/1) In Class
+* Week 10 (11/8)
+* Week 11 (11/15)
+* Final Project
+* Week 12 (11/22) In Class
+* Week 13 (11/29)
+* Week 14 (12/6)
+* Week 15 (12/13)
