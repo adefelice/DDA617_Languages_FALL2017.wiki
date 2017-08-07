@@ -65,7 +65,7 @@ TECHNIQUE
 * Basic input: mouseX, mouseY, pmouseX, pmouseY
 
 WEEK 4: 9/20
-* TOPIC
+TOPIC
 * Creating Uncertainty
 * If
 * Loops and Iteration
