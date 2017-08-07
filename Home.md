@@ -1,6 +1,6 @@
 # **Welcome to our home page for (DDA617) Languages (FALL2017). This will be used as our digital home.**
 
-Here is the syllabus.
+Here is the [Syllabus](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Syllabus).
 
 Here you can download the readings.
 
