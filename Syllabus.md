@@ -50,111 +50,111 @@ TOPIC:
 * Introductions
 
 WEEK 2: 9/6
-TOPIC
+TOPIC:
 * Beginning with Algorithms: Instructions-Based Art
-TECHNIQUE
+TECHNIQUE:
 * Introduction to Processing IDE, structure, syntax
 * Drawing: coordinates, points, lines, primitives, colors
 
 WEEK 3: 9/13
-TOPIC
+TOPIC:
 * Interactive Images and Drawing Machines
-TECHNIQUE
+TECHNIQUE:
 * Flow: setup and draw, basic functions
 * Variables and data types, arithmetic and for loops
 * Basic input: mouseX, mouseY, pmouseX, pmouseY
 
 WEEK 4: 9/20
-TOPIC
+TOPIC:
 * Creating Uncertainty
 * If
 * Loops and Iteration
-TECHNIQUE
+TECHNIQUE:
 * Inputs continued: mouse and key press, events
 * If statements and conditionals, random function
 
 
 WEEK 5: 9/27
-TOPIC
+TOPIC:
 * Interactive Structures and Nonlinear Narrative Models
 * (What can we take from experiments in interactive fiction, film, the web, and games? Looking at: hyperlink, phrasal templates, branching structures and CYOA, more)
 * Media in Motion
 * Why use GitHub?
-TECHNIQUE
+TECHNIQUE:
 * State changes
 * Loading images and fonts
 * Working with motion: speed, direction, translation
 * Introduction to GitHub
 
 WEEK 6: 10/4
-TOPIC
+TOPIC:
 * Interactive Structures Continued
-TECHNIQUE
+TECHNIQUE:
 * State changes, continued
 * Timers
 
 WEEK 7: 10/11
-TOPIC
+TOPIC:
 * Modularity
 * Interactivity Beyond the Computer Screen: Alternative Controllers and Interfaces
 * (What else can we do with these Interactive Models?)
-TECHNIQUE
+TECHNIQUE:
 * Creating functions
 
 WEEK 8: 10/18 (MIDTERM PROJECTS DUE)**
 * Midterm presentations / critiques
-TOPIC
+TOPIC:
 * Object Oriented Programming
-TECHNIQUE
+TECHNIQUE:
 * Intro to OOP
 
 WEEK 9: 10/25
-TOPIC
+TOPIC:
 OOP Continued
 * Arrays
 * Building Interactive Projects (What are some best practices and strategies for organizing?
 * What can we learn from cross-disciplinary approaches in traditional art media, iterative design, engineering, science, music composition, etc.?)
-TECHNIQUE
+TECHNIQUE:
 * Working with arrays, object arrays
 * Organizing, versioning, debugging
 
 WEEK 10: 11/1
-TOPIC
+TOPIC:
 * Art that sees.
 * Art that displays.
-TECHNIQUE
+TECHNIQUE:
 * Working with cameras and video.
 
 WEEK 11: 11/8
-TOPIC
+TOPIC:
 * Art that listens.
 * Art that talks.
-TECHNIQUE
+TECHNIQUE:
 * Working with sound and mics.
 
 WEEK 12: 11/15
-TOPIC
+TOPIC:
 * Art that is smart.
-TECHNIQUE
+TECHNIQUE:
 * Working with text and data.
 
 ///////////////////////////////// 11/22 - THANKSGIVING BREAK /////////////////////////////////
 
 WEEK 13: 11/29
-TOPIC
+TOPIC:
 * Art that is smarter.
 * (Working with data, continued. Plus: touching on networks, emergence, AI)
-TECHNIQUE
+TECHNIQUE:
 * Working with data
 
 WEEK 14: 12/6
-TOPIC
+TOPIC:
 * Experiential Interactives in Art, Design, and Entertainment
 * (What’s happening out there? Code-driven experiences and hyper-gamification)
-TECHNIQUE
+TECHNIQUE:
 * TBD, by request
 
 WEEK 15: 12/13 (FINAL PROJECTS DUE)
-TOPIC
+TOPIC:
 * Returning to the past, present, future: what is Interactive Art?
 * Final Project Presentations and Critiques
