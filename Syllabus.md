@@ -11,18 +11,18 @@ This course is an introduction to programming as a means of artistic expression.
 This course will provide the programming fundamentals necessary to create software-based and software-driven art and design. In addition, the course can be used as a stepping stone towards more complex (but not necessarily more powerful) programming environments such as Javascript, ActionScript, MEL, Java, C/C++, OpenFrameWorks.
 
 # REQUIRED TEXT AND MATERIALS: Please bring the following to every class:
-•	BOOK: Learning Processing: A Beginner’s Guide to Programming Images, Animation, and Interaction, by Daniel Shiffman, Morgan Kauffman, Second Edition, 2015. (Available in print, digital, and rentable formats. Be sure to get the newest edition.)
-•	External storage device, for storing and backing up your work.
-•	A sketchbook.
-•	Headphones, for open studio time-- nothing fancy needed.
+* BOOK: Learning Processing: A Beginner’s Guide to Programming Images, Animation, and Interaction, by Daniel Shiffman, Morgan Kauffman, Second Edition, 2015. (Available in print, digital, and rentable formats. Be sure to get the newest edition.)
+* External storage device, for storing and backing up your work.
+* A sketchbook.
+* Headphones, for open studio time-- nothing fancy needed.
 
 # PROJECTS AND ASSIGNMENTS:
-•	Weekly readings and technical exercises, for developing programming foundation and building conceptual framework.
-•	Weekly creative short study assignments, demonstrating programming proficiency and creative concept development.
-•	Two short art reviews of code-based, interactive artworks in NYC
-•	Midterm project – a largely self-directed work exploring the topics covered in the first half of the semester, using Processing.
-•	Final project – creation of a complete digital artwork realized through Processing, supported by independent research and iterative project development.
-•	Assignment details will be announced and posted on our class website in conjunction with each class.
+* Weekly readings and technical exercises, for developing programming foundation and building conceptual framework.
+* Weekly creative short study assignments, demonstrating programming proficiency and creative concept development.
+* Two short art reviews of code-based, interactive artworks in NYC
+* Midterm project – a largely self-directed work exploring the topics covered in the first half of the semester, using Processing.
+* Final project – creation of a complete digital artwork realized through Processing, supported by independent research and iterative project development.
+* Assignment details will be announced and posted on our class website in conjunction with each class.
 
 # ATTENDANCE AND PARTICIPATION:
 Students are expected to attend all classes, except in cases of emergency, grave illness, religious commitment, or pre-planned academic event / exhibition / conference. In the case of a planned absence, notify your instructor. For illnesses, provide documentation whenever possible. For any absence, it is the student’s responsibility to inquire with classmates for notes, make up any exercises completed in class, and to complete impending assignments.
