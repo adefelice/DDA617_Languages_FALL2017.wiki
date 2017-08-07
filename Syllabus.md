@@ -35,129 +35,127 @@ This course adheres to all academic integrity, plagiarism, computer and network 
 This course adheres to all Pratt policies on students with disabilities as listed in the bulletin. Students who require special accommodations for disabilities must obtain clearance from the Office of Disability Services at the beginning of the semester. They should contact Mai McDonald Graves, Director of Disability Resource Center, 718-802-3123.
 
 # GRADING:
-Attendance and Participation: 20%
-Weekly Assignments: 25%
-Midterm: 25%
-Final: 30%
+* Attendance and Participation: 20%
+* Weekly Assignments: 25%
+* Midterm: 25%
+* Final: 30%
 
 # COURSE SCHEDULE / CALENDAR:
 The topics and schedule are subject to change as needed. Assignment details and parameters are announced in class and posted to our GitHub Wiki each week.
 
 WEEK 1: 8/30
 TOPIC:
-What is Code-based Art?
-What is Interactive Art?
-(Analogue vs Digital; Reactive vs Interactive; What can we do differently with code?)
-Introductions
+* What is Code-based Art?
+* What is Interactive Art?
+* (Analogue vs Digital; Reactive vs Interactive; What can we do differently with code?)
+* Introductions
 
 WEEK 2: 9/6
 TOPIC
-•	Beginning with Algorithms: Instructions-Based Art
+* Beginning with Algorithms: Instructions-Based Art
 TECHNIQUE
-•	Introduction to Processing IDE, structure, syntax
-•	Drawing: coordinates, points, lines, primitives, colors
+* Introduction to Processing IDE, structure, syntax
+* Drawing: coordinates, points, lines, primitives, colors
 
 WEEK 3: 9/13
 TOPIC
-•	Interactive Images and Drawing Machines
+* Interactive Images and Drawing Machines
 TECHNIQUE
-•	Flow: setup and draw, basic functions
-•	Variables and data types, arithmetic and for loops
-•	Basic input: mouseX, mouseY, pmouseX, pmouseY
+* Flow: setup and draw, basic functions
+* Variables and data types, arithmetic and for loops
+* Basic input: mouseX, mouseY, pmouseX, pmouseY
 
 WEEK 4: 9/20
-TOPIC
-•	Creating Uncertainty
-•	If
-•	Loops and Iteration
+* TOPIC
+* Creating Uncertainty
+* If
+* Loops and Iteration
 TECHNIQUE
-•	Inputs continued: mouse and key press, events
-•	If statements and conditionals, random function
+* Inputs continued: mouse and key press, events
+* If statements and conditionals, random function
 
 
 WEEK 5: 9/27
 TOPIC
-•	Interactive Structures and Nonlinear Narrative Models
-•	(What can we take from experiments in interactive fiction, film, the web, and games? Looking at: hyperlink, phrasal templates, branching structures and CYOA, more)
-•	Media in Motion
-•	Why use GitHub?
+* Interactive Structures and Nonlinear Narrative Models
+* (What can we take from experiments in interactive fiction, film, the web, and games? Looking at: hyperlink, phrasal templates, branching structures and CYOA, more)
+* Media in Motion
+* Why use GitHub?
 TECHNIQUE
-•	State changes
-•	Loading images and fonts
-•	Working with motion: speed, direction, translation
-•	Introduction to GitHub
+* State changes
+* Loading images and fonts
+* Working with motion: speed, direction, translation
+* Introduction to GitHub
 
 WEEK 6: 10/4
 TOPIC
-•	Interactive Structures Continued
+* Interactive Structures Continued
 TECHNIQUE
-•	State changes, continued
-•	Timers
+* State changes, continued
+* Timers
 
 WEEK 7: 10/11
 TOPIC
-•	Modularity
-•	Interactivity Beyond the Computer Screen: Alternative Controllers and Interfaces
-•	(What else can we do with these Interactive Models?)
+* Modularity
+* Interactivity Beyond the Computer Screen: Alternative Controllers and Interfaces
+* (What else can we do with these Interactive Models?)
 TECHNIQUE
-•	Creating functions
+* Creating functions
 
 WEEK 8: 10/18 (MIDTERM PROJECTS DUE)**
-•	Midterm presentations / critiques
+* Midterm presentations / critiques
 TOPIC
-•	Object Oriented Programming
+* Object Oriented Programming
 TECHNIQUE
-•	Intro to OOP
+* Intro to OOP
 
 WEEK 9: 10/25
 TOPIC
-•	OOP Continued
-•	Arrays
-•	Building Interactive Projects (What are some best practices and strategies for organizing?
-•	What can we learn from cross-disciplinary approaches in traditional art media, iterative design, engineering, science, music composition, etc.?)
+OOP Continued
+* Arrays
+* Building Interactive Projects (What are some best practices and strategies for organizing?
+* What can we learn from cross-disciplinary approaches in traditional art media, iterative design, engineering, science, music composition, etc.?)
 TECHNIQUE
-•	Working with arrays, object arrays
-•	Organizing, versioning, debugging
+* Working with arrays, object arrays
+* Organizing, versioning, debugging
 
 WEEK 10: 11/1
 TOPIC
-•	Art that sees.
-•	Art that displays.
+* Art that sees.
+* Art that displays.
 TECHNIQUE
-•	Working with cameras and video.
+* Working with cameras and video.
 
 WEEK 11: 11/8
 TOPIC
-•	Art that listens.
-•	Art that talks.
+* Art that listens.
+* Art that talks.
 TECHNIQUE
-•	Working with sound and mics.
+* Working with sound and mics.
 
 WEEK 12: 11/15
 TOPIC
-•	Art that is smart.
+* Art that is smart.
 TECHNIQUE
-•	Working with text and data.
-
+* Working with text and data.
 
 ///////////////////////////////// 11/22 - THANKSGIVING BREAK /////////////////////////////////
 
-
 WEEK 13: 11/29
 TOPIC
-•	Art that is smarter.
-•	(Working with data, continued. Plus: touching on networks, emergence, AI)
+* Art that is smarter.
+* (Working with data, continued. Plus: touching on networks, emergence, AI)
 TECHNIQUE
-•	Working with data
+* Working with data
 
 WEEK 14: 12/6
 TOPIC
-•	Experiential Interactives in Art, Design, and Entertainment
-•	(What’s happening out there? Code-driven experiences and hyper-gamification)
+* Experiential Interactives in Art, Design, and Entertainment
+* (What’s happening out there? Code-driven experiences and hyper-gamification)
 TECHNIQUE
-•	TBD, by request
+* TBD, by request
 
 WEEK 15: 12/13 (FINAL PROJECTS DUE)
 TOPIC
-•	Returning to the past, present, future: what is Interactive Art?
-•	Final Project Presentations and Critiques
+* Returning to the past, present, future: what is Interactive Art?
+* Final Project Presentations and Critiques
