@@ -1,6 +1,5 @@
 # DDA617-01: LANGUAGES (INTERACTIVE) STUDIO FALL 2017 Wednesdays 05:00PM - 07:50PM | Myrtle Hall, Room 5E-05
-Assistant Prof: Andrea DeFelice
-Contact: adefelic@pratt.edu | Office Hours: by appointment
+Assistant Prof: Andrea DeFelice | Contact: adefelic@pratt.edu | Office Hours: by appointment
 Class GitHub Repository: https://github.com/adefelice/DDA617_Languages_FALL2017
 Getting Started with GitHub: https://github.com/adefelice/DDA617_Languages_FALL2017/wiki
 
