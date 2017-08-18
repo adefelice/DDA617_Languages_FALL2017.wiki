@@ -35,11 +35,13 @@ We will get into more GitHub basics as we go!
 
 This video is a pretty good overview of the basic process above, but ignore the Atom and web stuff:
 
-Using the GitHub Desktop App: https://youtu.be/BKr8lbx3uFY
+* Using the GitHub Desktop App: https://youtu.be/BKr8lbx3uFY
+
 Here are the Noob videos we watched in class, if you want to refer back to them:
 
-A short history of Git and GitHub: https://youtu.be/1h9_cB9mPT8
-Common Workflows: https://youtu.be/_ALeswWzpBo
+* A short history of Git and GitHub: https://youtu.be/1h9_cB9mPT8
+* Common Workflows: https://youtu.be/_ALeswWzpBo
+
 For more help:
 
-https://help.github.com/desktop/
+* https://help.github.com/desktop/
