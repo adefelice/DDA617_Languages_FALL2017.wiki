@@ -10,7 +10,7 @@ And [resources.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Res
 
 [Things to see.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Things-to-see)
 
-Assignments:
+### Assignments:
 
 * Week 1 (8/30)
 * Week 2 (9/6)
@@ -29,3 +29,5 @@ Assignments:
 * Week 13 (11/29)
 * Week 14 (12/6)
 * Week 15 (12/13)
+
+### **CLASS REPOSITORIES:**
