@@ -4,7 +4,7 @@ Here is the [Syllabus](https://github.com/adefelice/DDA617_Languages_FALL2017/wi
 
 Here you can download the [readings.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Readings).
 
-Here you can find the class notes.
+Here you can find the [class notes.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Class-notes).
 
 And [resources.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Resources).
 
