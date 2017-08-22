@@ -23,4 +23,4 @@ For inspiration, revisit some of the artists we have looked at. For more inspira
 
 Due by the beginning of our next class.
 
-Check out additional resources on our Resources page.
+Check out additional resources on our [Resources page.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Resources)
