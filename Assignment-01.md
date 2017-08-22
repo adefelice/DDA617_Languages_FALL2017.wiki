@@ -6,7 +6,7 @@
 
 * “Interactivity- who cares?” by Simon Penny (2010).
 
-Go here to download the readings.
+[Go here to download the readings.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Readings)
 
 **Watch**:
 
@@ -57,4 +57,4 @@ Gather/purchase required materials for class (most critically, the Shiffman book
 
 Upcoming Show Reviews for Interactive and Code-driven Artworks:
 
-Two short art reviews are due (200-500 words), one by midterm (October 11) and one by the end of the semester (December 13). Start looking around at museum and gallery listings, to see where interactive and code-driven artworks are being exhibited. We will compile an ongoing list as a class, with exhibits to check out.
+Two short art reviews are due (200-500 words), one by midterm (October 18th) and one by the end of the semester (December 13th). Start looking around at museum and gallery listings, to see where interactive and code-driven artworks are being exhibited. We will compile an ongoing list as a class, with exhibits to check out.
