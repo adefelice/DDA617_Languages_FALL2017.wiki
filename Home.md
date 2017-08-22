@@ -8,7 +8,7 @@ Here you can find the class notes.
 
 And [resources.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Resources).
 
-Things to See.
+[Things to see.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Things-to-see)
 
 Assignments:
 
