@@ -6,7 +6,7 @@ Here you can download the [readings.](https://github.com/adefelice/DDA617_Langua
 
 Here you can find the class notes.
 
-And resources.
+And [resources.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Resources).
 
 Things to See.
 
