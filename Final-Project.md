@@ -1,10 +1,6 @@
-# Assignment: Final Project (Weeks 12 through 16 (11/15 - 12/13))
+# Assignment: Final Project (Weeks 12 through 16 (11/15 - 12/13)
 
 **Final Project Proposals (due Wednesday, November 8)**
-
-Congratulations! You have been selected to submit to the DDA LANGUAGES INTERACTIVE FINAL PROJECTS EXHIBITION! The exhibition opens and closes on December 7, with a reception held from 5-7:50 PM!
-
-We are accepting works in any code-driven media (image, video, sound, augmented sculpture, website, etc.) that pushes the boundaries of interactive art: that means your work!
 
 ## **Final Projects must:**
 * Use Processing or p5.js.
@@ -32,7 +28,7 @@ Add proposals to GitHub as a new page called "final project proposal."
 
 ## **Final Portfolios**
 
-* Revisions to past assignments will be accepted until November 30.
+* Revisions to past assignments will be accepted until November 29.
 * Do not delete/replace any of the assignments, but add changes as comments.
 
 ## **Final Project Documentation**
@@ -46,12 +42,11 @@ Add proposals to GitHub as a new page called "final project proposal."
 * Evaluation: During the final exhibition, did people interact with your project as expected? What changes and additions would you make to the project, if you were to work on it further?
 
 ## **Important dates:**
-* November 8: proposal due
-* November 12: revised proposal due, after feedback
-* November 15: demo #1 (present project progress)
-* November 29: demo #2 (present project progress) / portfolio of semester work due (minus final projects)
-* December 6: exhibition / final class
-* December 13: final project documentation due
-* Think about these dates, and make sure to scale the project so that it can be completed in this time frame!
+November 8 - proposal due
+November 15 - revised proposal due, after feedback
+November 29 - demo #1 (present project progress)
+December 6 - demo #2 (present project progress) / portfolio of semester work due (minus final projects)
+December 13 - exhibition / final class / and final documentation of the work is due.
+Think about these dates, and make sure to scale the project so that it can be completed in this time frame!
 
-I look forward to seeing the proposals!!
+CONGRATULATIONS and I look forward to seeing the proposals!!
