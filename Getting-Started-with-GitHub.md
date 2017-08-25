@@ -17,7 +17,7 @@
 
 1. You should now have your repo online at GitHub.com and cloned locally on your computer.
 
-1. Place your Short Study 1 assignment into your local repo. The folder (and .pde file inside of it) should be labeled SSI_firstName.
+1. Place your Short Study #1 Assignment (Algorithmic drawing - see [Assignment 02](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Assignment-02)) into your local repo. The folder (and .pde file inside of it) should be labeled SSI_firstName. 
 
 1. Go back to your GitHub app. You should see a notice of uncommitted changes, because your local repo just changed. Select the changes that you want to commit, and write a summary of the commit (for example: “creates ss1”). Select “Commit to master”. You should now see no more uncommitted changes.
 
