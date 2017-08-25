@@ -11,9 +11,9 @@
 
 1. Download GitHub for desktop at: https://desktop.github.com . Install and open the application. Sign in with your Github.com login.
 
-1. Go back to the online repo and select the green “Clone or download” button, then select “open in desktop”
+1. Go back to the online repository and select the green “Clone or download” button, then select “open in desktop”
 
-1. You should see a prompt asking where you want to clone the repo. (I keep mine at Documents/Processing where Processing sketches go by default on a Mac.)
+1. You should see a prompt asking where you want to clone the repos. (I keep mine at Documents/Processing where Processing sketches go by default on a Mac.)
 
 1. You should now have your repo online at GitHub.com and cloned locally on your computer.
 
