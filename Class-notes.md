@@ -2,22 +2,18 @@
 
 (8/30)
 
-Download Keynote PDF here: [DDA617_WEEK01](https://www.dropbox.com/s/pb8f2247rvh32hk/DDA617_WEEK01.pdf?dl=0)
+Download TODAY'S Keynote PDF here: [DDA617_WEEK01](https://www.dropbox.com/s/pb8f2247rvh32hk/DDA617_WEEK01.pdf?dl=0)
 
-Where have we been, and where are we going?
-The Senster (1970) – Edward Ihnatowicz: https://youtu.be/1jDt5unArNk
+* **Where have we been, and where are we going?** The Senster (1970) – Edward Ihnatowicz: https://youtu.be/1jDt5unArNk
 
-Beginning to define our terms:
-What is "code"? What is "interactive" vs "reactive" vs "participatory"?
+* **Beginning to define our terms:** What is "code"? What is "interactive" vs "reactive"?
 
-Is interactive art always digital?
-Kinetic sculpture by Karina Smigla-Bobinski: https://youtu.be/OcNtvfALW1Y
+* **Is interactive art always digital?** Kinetic sculpture by Karina Smigla-Bobinski: https://youtu.be/OcNtvfALW1Y
 
-Interactivity beyond human participation:
-Ken Rinaldo, Spider Haus Movies: http://www.kenrinaldo.com/portfolio/spider-haus-movies/
+* **Interactivity beyond human participation:** Ken Rinaldo, Spider Haus Movies: http://www.kenrinaldo.com/portfolio/spider-haus-movies/
 
-The main question for this course: What can code allow art to do differently?
+* The main question for this course: What can code allow art to do differently?
 
-Art/Code Propoganda:
-Casey Reas- Drawing with Code: https://youtu.be/_8DMEHxOLQE
-Working with Data: https://youtu.be/99gMbK2QCKE
+* **Art/Code Propoganda:**
+1. Casey Reas- Drawing with Code: https://youtu.be/_8DMEHxOLQE
+1. Working with Data: https://youtu.be/99gMbK2QCKE
