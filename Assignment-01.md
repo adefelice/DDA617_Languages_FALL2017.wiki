@@ -1,5 +1,7 @@
 # Assignment: Week #1 (8/30)
 
+Download today's Keynote here: [DDA617_WEEK01](https://www.dropbox.com/s/pb8f2247rvh32hk/DDA617_WEEK01.pdf?dl=0)
+
 **Readings**:
 
 * “What is Code?” in Form + Code by Casey Reas, Chandler McWilliams, LUST (2010): Pages 10-25
