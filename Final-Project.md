@@ -42,11 +42,12 @@ Add proposals to GitHub as a new page called "final project proposal."
 * Evaluation: During the final exhibition, did people interact with your project as expected? What changes and additions would you make to the project, if you were to work on it further?
 
 ## **Important dates:**
-November 8 - proposal due
-November 15 - revised proposal due, after feedback
-November 29 - demo #1 (present project progress)
-December 6 - demo #2 (present project progress) / portfolio of semester work due (minus final projects)
-December 13 - exhibition / final class / and final documentation of the work is due.
+* November 15 - proposal due
+* November 26 (A Sunday - not a class day) Revised proposal due, after feedback
+* November 29 - demo #1 (present project progress)
+* December 6 - demo #2 (present project progress) / portfolio of semester work due (minus final projects)
+* December 13 - exhibition / final class / and final documentation of the work is due.
+
 Think about these dates, and make sure to scale the project so that it can be completed in this time frame!
 
 CONGRATULATIONS and I look forward to seeing the proposals!!
