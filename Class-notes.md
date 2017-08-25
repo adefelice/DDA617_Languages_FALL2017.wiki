@@ -1,7 +1,8 @@
-CLASS NOTES
-This is the spot for class notes: topics discussed, questions asked, videos watched.
+# CLASS NOTES: This is the spot for class notes: topics discussed, questions asked, videos watched.
 
-(8/31)
+(8/30)
+
+Download Keynote PDF here: [DDA617_WEEK01](https://www.dropbox.com/s/pb8f2247rvh32hk/DDA617_WEEK01.pdf?dl=0)
 
 Where have we been, and where are we going?
 The Senster (1970) – Edward Ihnatowicz: https://youtu.be/1jDt5unArNk
