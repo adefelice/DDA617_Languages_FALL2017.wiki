@@ -1,6 +1,4 @@
-# Assignment: Week #9 (10/25)  
-
-**Read and Do:**
+# Assignment Week 10 for 11/1 – DUE 11/8
 
 Read and do the exercises in the following chapters. Code along in Processing-- do not just read the book!
 
@@ -18,11 +16,10 @@ Create a short study exploring video in Processing. The concept is up to you.
 * as //comments: at the top of your sketch: title, your name, brief description of the work, any instructions or control details.
 * as //comments: annotations, explaining what each part does.
 * Optionally, you may work with a partner on this assignment.
+* Push your sketch to your GitHub Repo as “SS5_title_yourName” (If you are working with a partner, push to each of your repositories)
 
-Due by Wednesday, 11/1.
-Push your sketch to your GitHub Repo as “SS5_title_yourName”
-(If you are working with a partner, push to each of your repositories)
+Due by Wednesday, 11/8.
 
-**Final Project Brainstorm**
+**Final Project Brainstorm:**
 
-Begin to brainstorm ideas for your final project. (Proposals are due 11/8.)
+Begin to brainstorm ideas for your final project. (Proposals are due 11/15.)
