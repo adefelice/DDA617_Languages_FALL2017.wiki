@@ -1,6 +1,6 @@
 # CLASS NOTES: This is the spot for class notes: topics discussed, questions asked, videos watched.
 
-(8/30)
+## (WEEK 01 - 8/30)
 
 Download TODAY'S Keynote PDF here: [DDA617_WEEK01](https://www.dropbox.com/s/pb8f2247rvh32hk/DDA617_WEEK01.pdf?dl=0)
 
@@ -17,3 +17,9 @@ Download TODAY'S Keynote PDF here: [DDA617_WEEK01](https://www.dropbox.com/s/pb8
 * **Art/Code Propoganda:**
 1. Casey Reas- Drawing with Code: https://youtu.be/_8DMEHxOLQE
 1. Working with Data: https://youtu.be/99gMbK2QCKE
+
+
+## (WEEK 02 - 9/6)
+Presentation: Algorithmic Art
+
+Download TODAY'S Keynote PDF here: [Algorithmic Art](https://www.dropbox.com/s/u9w9d1nvwzuy1rl/Algorithmic_Art.pdf?dl=0)
