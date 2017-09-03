@@ -6,7 +6,7 @@
 
 * Go to the Settings tab of your repo online.
 * Under Options, click on Collaborators.
-* Search for me: berkz
+* Search for me: adefelice
 * When you find me, click on Add Collaborator
 
 1. Download GitHub for desktop at: https://desktop.github.com . Install and open the application. Sign in with your Github.com login.
