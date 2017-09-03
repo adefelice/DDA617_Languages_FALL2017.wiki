@@ -12,7 +12,7 @@ And [resources.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Res
 
 ### Assignments:
 
-* Week 1 (8/30)
+* [Week 1 (8/30)](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Assignment-01)
 * Week 2 (9/6)
 * Week 3 (9/13)
 * Week 4 (9/20)
