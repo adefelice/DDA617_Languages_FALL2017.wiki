@@ -23,3 +23,25 @@ Download TODAY'S Keynote PDF here: [DDA617_WEEK01](https://www.dropbox.com/s/pb8
 Presentation: Algorithmic Art
 
 Download TODAY'S Keynote PDF on Algorithmic Art here: [617_WEEK02_ALGORITHMS.pdf](https://www.dropbox.com/s/dfv03vwsbbujxbe/617_WEEK02_ALGORITHMS.pdf?dl=0)
+
+## (WEEK 03 - 9/13)
+**NONLINEAR / INTERACTIVE STORY MODELS**
+
+**Phrasal Template**
+* Like Mad Libs - [http://www.madlibs.com/](http://www.madlibs.com/)
+* Loveletter, by Christopher Strachey: [http://www.gingerbeardman.com/loveletter/](http://www.gingerbeardman.com/loveletter/)
+* Art Critique Generator: [http://www.pixmaven.com/phrase_generator.html](http://www.pixmaven.com/phrase_generator.html)
+* Machine Imagined Art: [http://www.shardcore.org/cgi-bin/getArtwork.pl](http://www.shardcore.org/cgi-bin/getArtwork.pl)
+
+**Hyperlink** - Like a Wiki.
+* The Jew's Daughter, by Judd Morrissey: [http://www.thejewsdaughter.com](http://www.thejewsdaughter.com)
+* Karsmashians, by Hannah Epstein: [https://youtu.be/GotYUP5UOm8](https://youtu.be/GotYUP5UOm8)
+* MIRANDA JULY: [http://noonebelongsheremorethanyou.com/](http://noonebelongsheremorethanyou.com/)
+
+**Branching**
+* Like “Choose Your Own Adventure” ([CYOA](https://en.wikipedia.org/wiki/Choose_Your_Own_Adventure)).
+* CYOA Analysis:[ http://samizdat.cc/cyoa/]( http://samizdat.cc/cyoa/)
+* Coming Out Simulator, by Nicky Case: [https://ncase.itch.io/coming-out-simulator-2014](https://ncase.itch.io/coming-out-simulator-2014)
+
+**Narrative Structures and Multiple State Systems**
+* [http://www.6amhoover.com/viva/chapter_one/diagrams/index.htm](http://www.6amhoover.com/viva/chapter_one/diagrams/index.htm)
