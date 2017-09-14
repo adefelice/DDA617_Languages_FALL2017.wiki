@@ -31,10 +31,10 @@ And [resources.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Res
 * Week 15 (12/13)
 
 ### **CLASS REPOSITORIES:**
-[Sam](https://github.com/gumpbubba/languages_samwarga)
-[Manamai](https://github.com/manamine/languages_manamai)
-[Xueting](https://github.com/snowystreet/LanguagesXueting)
-[Jiaqi](https://github.com/youkaki/Jiaqi)
-[Katie](https://github.com/kkuccino/Languages_Katie-Glore)
-[Bilin](https://github.com/bilinchen/Bilin)
-[Ellen](https://github.com/ellenhdonnelly/Languages_Ellen)
+* [Sam](https://github.com/gumpbubba/languages_samwarga)
+* [Manamai](https://github.com/manamine/languages_manamai)
+* [Xueting](https://github.com/snowystreet/LanguagesXueting)
+* [Jiaqi](https://github.com/youkaki/Jiaqi)
+* [Katie](https://github.com/kkuccino/Languages_Katie-Glore)
+* [Bilin](https://github.com/bilinchen/Bilin)
+* [Ellen](https://github.com/ellenhdonnelly/Languages_Ellen)
