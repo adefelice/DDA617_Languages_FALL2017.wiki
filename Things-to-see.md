@@ -8,9 +8,11 @@ BRDG STUDIOS PRESENTS: BLINK VR - OPENING RECEPTION Sept 7 6-8pm on thru Sept 29
 Harvestworks Events: FIND ME by Christina Campanella, and RED, by Cecilia Lopez
 http://www.harvestworks.org/category/events/
 
-Bitforms Gallery
-Daniel Canogar: Echo
-September 8 – October 14, 2017, opening Sept 8 6-8pm
+Cate Giordano: After the fire is gone,
+September 15 – October 22, 2017 - At 
+[Microscope Gallery](http://www.microscopegallery.com/?page_id=19902)
+
+Daniel Canogar: Echo, September 8 – October 14, 2017 At Bitforms Gallery.
 http://www.bitforms.com/
 
 Luhring Augustine Gallery Chelsea
