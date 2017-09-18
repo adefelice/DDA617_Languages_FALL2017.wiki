@@ -12,6 +12,16 @@ Cate Giordano: After the fire is gone,
 September 15 – October 22, 2017 - At 
 [Microscope Gallery](http://www.microscopegallery.com/?page_id=19902)
 
+RAFAËL ROZENDAAL: “Anti Social" |
+Date & Time: September 8 - October 14, 2017 |
+Postmasters Gallery | 54 Franklin Street, New York City, 10013 |
+http://www.postmastersart.com/
+
+YUKI MATSUEDA: ”Super Ordinary" |
+September 21 - November 19, 2017 |
+BLANK SPACE | 30 Gansevoort Street, New York |
+http://www.blankspaceart.com/
+
 Daniel Canogar: Echo, September 8 – October 14, 2017 At Bitforms Gallery.
 http://www.bitforms.com/
 
