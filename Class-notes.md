@@ -45,3 +45,19 @@ Download TODAY'S Keynote PDF on Algorithmic Art here: [617_WEEK02_ALGORITHMS.pdf
 
 **Narrative Structures and Multiple State Systems**
 * [http://www.6amhoover.com/viva/chapter_one/diagrams/index.htm](http://www.6amhoover.com/viva/chapter_one/diagrams/index.htm)
+
+## (WEEK 04 - 9/20)
+See Repository for IN CLASS SKETCHES ON:
+* Creating Uncertainty
+* If
+* Loops and Iteration
+* Inputs continued: mouse and key press (event functions)
+* If statements and conditionals, random function
+
+## (WEEK 05 - 9/27)
+FONT Download for in-class sketch: [CLICK HERE](https://www.dropbox.com/sh/zrb300fafvx07fx/AADV9HBLWA1ghb7FzwTB4_sAa?dl=0)
+See Repository for IN CLASS SKETCHES ON:
+* Strings
+* Text
+* State Change
+* Timer
