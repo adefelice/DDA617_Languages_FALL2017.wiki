@@ -55,7 +55,7 @@ See Repository for IN CLASS SKETCHES ON:
 * If statements and conditionals, random function
 
 ## (WEEK 05 - 9/27)
-FONT Download for in-class sketch: [CLICK HERE](https://www.dropbox.com/sh/zrb300fafvx07fx/AADV9HBLWA1ghb7FzwTB4_sAa?dl=0)
+Downloads for in-class sketch: [CLICK HERE](https://www.dropbox.com/sh/zrb300fafvx07fx/AADV9HBLWA1ghb7FzwTB4_sAa?dl=0)
 See Repository for IN CLASS SKETCHES ON:
 * Strings
 * Text
