@@ -82,7 +82,7 @@ Interactivity: Open Interactivity vs Closed Interactivity
 * [http://www.jeffreyshawcompendium.com/portfolio/configuring-the-cave/](http://www.jeffreyshawcompendium.com/portfolio/configuring-the-cave/)
 
 **Very Nervous System (1986-1990) by David Rokeby** (Body as sound controller - tracking with camera input)
-[http://www.davidrokeby.com/vns.html](http://www.davidrokeby.com/vns.html)
+* [http://www.davidrokeby.com/vns.html](http://www.davidrokeby.com/vns.html)
 
 **Robotic Flower Garden (2006-2009) by Sena Clara Creston** (Body controlling kinetic output - via proximity sensor)
 * [https://youtu.be/El1G3lEpuxE](https://youtu.be/El1G3lEpuxE)
@@ -91,10 +91,10 @@ Interactivity: Open Interactivity vs Closed Interactivity
 * [http://www.senaclaracreston.com/Garden.html](http://www.senaclaracreston.com/Garden.html)
 
 **Frequency and Volume (2003) by Rafael Lozano Hemmer** (Body as radio controller - via camera)
-[http://www.lozano-hemmer.com/frequency_and_volume.php](http://www.lozano-hemmer.com/frequency_and_volume.php)
+* [http://www.lozano-hemmer.com/frequency_and_volume.php](http://www.lozano-hemmer.com/frequency_and_volume.php)
 
 **The Treachery of Sanctuary (2012) by Chris Milk** (Bodies controlling augmented bodies - via Kinect)
-[https://youtu.be/I5__9hq-yas](https://youtu.be/I5__9hq-yas)
+* [https://youtu.be/I5__9hq-yas](https://youtu.be/I5__9hq-yas)
 
 **Cockroach Controlled Robot (2006) by Garnet Hertz** (Cockroach controller)
-[https://youtu.be/kA87IctQ17U](https://youtu.be/kA87IctQ17U)
+* [https://youtu.be/kA87IctQ17U](https://youtu.be/kA87IctQ17U)
