@@ -70,9 +70,9 @@ Interactivity: Open Interactivity vs Closed Interactivity
 
 **Lorna (1979-1983) by Lynn Hershman Leeson** (Said to be first interactive video disk)
 * Video doc on youtube: [https://www.youtube.com/watch?v=erSDdku0edI](https://www.youtube.com/watch?v=erSDdku0edI)
+* [https://www.youtube.com/watch?v=erSDdku0edI](https://www.youtube.com/watch?v=erSDdku0edI)
 
 **Artificial Changelings (1998) by Toni Dove**
-* [https://www.youtube.com/watch?v=erSDdku0edI](https://www.youtube.com/watch?v=erSDdku0edI)
 * [http://v2.nl/archive/works/artificial-changelings](http://v2.nl/archive/works/artificial-changelings)
 
 **Legible Cities (1988-1991) by Jeffrey Shaw** (Bike as video controller)
