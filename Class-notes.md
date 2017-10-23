@@ -98,3 +98,15 @@ Interactivity: Open Interactivity vs Closed Interactivity
 
 **Cockroach Controlled Robot (2006) by Garnet Hertz** (Cockroach controller)
 * [https://youtu.be/kA87IctQ17U](https://youtu.be/kA87IctQ17U)
+
+# (WEEK 09 - 10/25)   
+## ARRAYS   
+
+Voice Tunnel (2013), by Rafael Lozano Hemmer   
+http://www.lozano-hemmer.com/voice_tunnel.php   
+
+Voice Array (2011), by Hemmer (similar to previous project, gallery scale)   
+http://www.lozano-hemmer.com/voice_array.php   
+
+Keep Calm and Tickle the Dog (2014), by Raven Kwok   
+https://www.openprocessing.org/sketch/167470
