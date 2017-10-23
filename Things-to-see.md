@@ -20,6 +20,19 @@ DUMBO, Brooklyn, NY 11201
 6–10pm   
 https://nymediacenter.com/events/event/?id=B00E80F9-9B80-4A72-8610D893D6744230&slugid=identity-0-0   
 
+SERKAN ÖZKAYA   
+We Will Wait   
+Postmasters Gallery   
+October 21 - November 25, 2017   
+54 Franklin Street, New York City, 10013   
+http://www.postmastersart.com/
+
+Jonathan Monaghan: Disco Beast   
+Bitforms Gallery   
+October 26 – December 10, 2017   
+131 Allen Street  New York, NY  10002   
+http://www.bitforms.com/exhibitions/monaghan-2017
+
 Displaced Plan   
 Friday, December 8, 2017 7:00pm - 10:00pm    
 CultureHub    
