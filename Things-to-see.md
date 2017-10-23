@@ -2,58 +2,39 @@
 
 ### **EXHIBITS**
 
-http://nymediacenter.com/events/
-BRDG STUDIOS PRESENTS: BLINK VR - OPENING RECEPTION Sept 7 6-8pm on thru Sept 29th 2017
+YUKI MATSUEDA: ”Super Ordinary"   
+September 21 - November 19, 2017   
+BLANK SPACE | 30 Gansevoort Street, New York   
+[http://www.blankspaceart.com/](http://www.blankspaceart.com/)
 
-Harvestworks Events: FIND ME by Christina Campanella, and RED, by Cecilia Lopez
-http://www.harvestworks.org/category/events/
+****Luhring Augustine Gallery Chelsea    
+Ghosts and UFOs: Projections for Well-Lit Spaces, an exhibition by the American artist Tom Friedman   
+September 8 - October 28, 2017 | Opening: Thursday, September 7, 6-8p   
+[http://www.luhringaugustine.com/exhibitions/tom-friedman3](http://www.luhringaugustine.com/exhibitions/tom-friedman3)   
 
-Cate Giordano: After the fire is gone,
-September 15 – October 22, 2017 - At 
-[Microscope Gallery](http://www.microscopegallery.com/?page_id=19902)
+Displaced Plan   
+Friday, December 8, 2017 7:00pm - 10:00pm    
+CultureHub    
+47 Great Jones St, 3rd Floor New York, NY    
+[http://www.culturehub.org/events/2017/12/8/displaced-plan](http://www.culturehub.org/events/2017/12/8/displaced-plan)   
 
-RAFAËL ROZENDAAL: “Anti Social" |
-Date & Time: September 8 - October 14, 2017 |
-Postmasters Gallery | 54 Franklin Street, New York City, 10013 |
-http://www.postmastersart.com/
-
-YUKI MATSUEDA: ”Super Ordinary" |
-September 21 - November 19, 2017 |
-BLANK SPACE | 30 Gansevoort Street, New York |
-http://www.blankspaceart.com/
-
-Daniel Canogar: Echo, September 8 – October 14, 2017 At Bitforms Gallery.
-http://www.bitforms.com/
-
-Luhring Augustine Gallery Chelsea
-Ghosts and UFOs: Projections for Well-Lit Spaces, an exhibition by the American artist Tom Friedman
-September 8 - October 28, 2017 | Opening: Thursday, September 7, 6-8pm
-http://www.luhringaugustine.com/exhibitions/tom-friedman3
-
-Trevor Paglen: A Study of Invisible Images
-September 8 – October 21, 2017
-Metro Pictures
-519 West 24th Street
-New York, NY 10011
-http://www.metropictures.com/exhibitions/trevor-paglen4
-
-Caughtinmoment, by Lorna Mills, Jun 21–Oct 2, 2017 at Whitney Museum, $17 Student admission, Fridays 7-10 PM Pay What You Wish
+Faith holland  
+Transfer Gallery   
+October 21st through January 6th, 2018   
+OPENING RECEPTION: Saturday, October 21st from 6-10PM   
+1030 Metropolitan Avenue in Brooklyn   
+[http://transfergallery.com/speculative-fetish-faith-holland/ ](http://transfergallery.com/speculative-fetish-faith-holland/ )   
 
 ## Keep checking back at:
 
-The New Museum :: http://www.newmuseum.org/exhibitions/upcoming
-
-Tanya Bonakdar Gallery, 521 West 21st Street, New York, NY  10011, http://www.tanyabonakdargallery.com/exhibitions/
-
-The Current :: http://www.current.mu/
-
-Eyebeam :: http://eyebeam.org/
-
-http://www.culturehub.org/events/
-
-http://rhizome.org/events/
-
-http://whiteboxnyc.org/
+* The New Museum :: http://www.newmuseum.org/exhibitions/upcoming
+* Microscope Gallery
+* Tanya Bonakdar Gallery, 521 West 21st Street, New York, NY  10011 :: http://www.tanyabonakdargallery.com/exhibitions/
+* The Current :: http://www.current.mu/
+* Eyebeam :: http://eyebeam.org/
+* http://www.culturehub.org/events/
+* http://rhizome.org/events/
+* http://whiteboxnyc.org/
 
 ## Ongoing:
 
@@ -71,8 +52,3 @@ CityTech Gravesend Inn Haunted House
 October 19-31, 2017 [(see schedule here)](https://www.citytechtheatreworks.org/gravesendinn/).
 at Vorhees Theatre
 $5 student tickets
-
-Maker Faire
-September 23 to September 24 2017
-New York Hall of Science
-Museum admission on September 23 & 24 requires purchase of a World Maker Faire ticket.
