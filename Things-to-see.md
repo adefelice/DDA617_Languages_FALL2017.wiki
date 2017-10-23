@@ -7,10 +7,18 @@ September 21 - November 19, 2017
 BLANK SPACE | 30 Gansevoort Street, New York   
 [http://www.blankspaceart.com/](http://www.blankspaceart.com/)
 
-****Luhring Augustine Gallery Chelsea    
+Luhring Augustine Gallery Chelsea    
 Ghosts and UFOs: Projections for Well-Lit Spaces, an exhibition by the American artist Tom Friedman   
 September 8 - October 28, 2017 | Opening: Thursday, September 7, 6-8p   
 [http://www.luhringaugustine.com/exhibitions/tom-friedman3](http://www.luhringaugustine.com/exhibitions/tom-friedman3)   
+
+Identity 0.0   
+Made in NY Media Center   
+THU NOVEMBER 2 – NOVEMBER 30   
+30 John Street   
+DUMBO, Brooklyn, NY 11201   
+6–10pm   
+https://nymediacenter.com/events/event/?id=B00E80F9-9B80-4A72-8610D893D6744230&slugid=identity-0-0   
 
 Displaced Plan   
 Friday, December 8, 2017 7:00pm - 10:00pm    
