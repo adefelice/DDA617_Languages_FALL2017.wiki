@@ -20,7 +20,7 @@ And [resources.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Res
 * [Week 6 (10/4)--> See Week 5](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Assignment-05-AND-06)
 * [Week 7 (10/11)](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Assignment-07)
 * [Week 8 (10/18)](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Assignment-08)
-* Week 9 (10/25)
+* [Week 9 (10/25)](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Assignment-09)
 * Week 10 (11/1) In Class
 * Week 10 (11/8)
 * Week 11 (11/15)
