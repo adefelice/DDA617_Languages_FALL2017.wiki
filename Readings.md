@@ -9,5 +9,3 @@ _Click on links to download_
 ["Chapter 7: Media" and "Chapter 8: Motion" from Make: Getting Started with Processing, by Casey Reas and Ben Fry, Maker Media (2015)](https://www.dropbox.com/s/rebiwcdxa8nnstt/5_Media_and_Motion.pdf?dl=0)
 
 (Note: this full book is available online for free: [Make: Getting Started with Processing](http://cmuems.com/resources/getting_started_with_processing.pdf))
-
-[Selection on Serial Communication From "Make: Getting Started with Arduino (Third Edition)": Pages 66-72](https://www.dropbox.com/s/2alwry5qqjs2tpe/Make_Arduino_Serial.pdf?dl=0)
