@@ -15,12 +15,11 @@ As previously discussed, these projects should build off of and advance the tool
 
 ## **To include in your proposal:**
 * Brief description of the concept and experience.
-* What is the media (interactive sculpture, interactive drawing, musical instrument, interactive video, etc.)?
-* What does it look like? How will it be exhibited?
+* What is the media (interactive drawing, interactive game, musical instrument, interactive video, etc.)?
+* What does it look like? How will it be designed?
 * What software, hardware, and materials will be used?
-* What skills and techniques do you already know?
+* What skills and techniques will be implemented that you already know?
 * What skills and techniques do you need to research and learn?
-* What are the potential technical and physical needs for exhibiting the project?
 * Create a calendar of tasks, to include with your proposal:
 * Outline the steps for completing the project, with a proposed week by week timeline. Include any research, tutorials to complete, sketch iterations, and testing.
 
