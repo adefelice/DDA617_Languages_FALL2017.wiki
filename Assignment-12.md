@@ -6,6 +6,8 @@
 * Present a first demo of your final project in progress. Be prepared to discuss your project concept and to show a working prototype of the project, with a basic interactive system in place.
 
 Due for Wednesday, November 29.
+Read: In "Learning Processing" by Daniel Shiffman (Second Edition, 2015):
+* Chapter 21: Exporting (Pages 473-482)
 
 **Who Inspires You?**
 
