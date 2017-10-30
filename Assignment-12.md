@@ -1,4 +1,4 @@
-# Assignment Week 12 (11/5) DUE for 11/26 & 11/29 (OVER AND THROUGH TG BREAK)
+# Assignment Week 12 (11/15) DUE for 11/26 & 11/29 (OVER AND THROUGH TG BREAK)
 
 * Revise Final Project Proposals
 * Revise proposals as needed, on your Wiki by Sunday, November 26.
