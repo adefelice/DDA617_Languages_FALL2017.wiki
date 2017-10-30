@@ -17,7 +17,7 @@ As previously discussed, these projects should build off of and advance the tool
 * Brief description of the concept and experience.
 * What is the media (interactive drawing, interactive game, musical instrument, interactive video, etc.)?
 * What does it look like? How will it be designed?
-* What software, hardware, and materials will be used?
+* What is the platform of choice for display? On screen from Processing or in a web browser?
 * What skills and techniques will be implemented that you already know?
 * What skills and techniques do you need to research and learn?
 * Create a calendar of tasks, to include with your proposal:
