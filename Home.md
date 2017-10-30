@@ -24,8 +24,7 @@ And [resources.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Res
 * [Week 10 (11/1) IN CLASS](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Assignment-10)
 * [Week 11 (11/8)](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Assignment-11)
 * Week 12 (11/15)
-* Final Project
-* Week 13 (11/22)
+* Week 13 (11/22) TG BREAK
 * Week 14 (11/29)
 * Week 15 (12/6)
 * Week 16 (12/13)
