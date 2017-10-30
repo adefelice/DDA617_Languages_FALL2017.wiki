@@ -112,9 +112,9 @@ Keep Calm and Tickle the Dog (2014), by Raven Kwok
 https://www.openprocessing.org/sketch/167470
 
 # (WEEK 10 - 11/1)
-**## VIDEO MIRRORS**
+## VIDEO MIRRORS
 
-**Daniel Rozin: ** 
+**Daniel Rozin:**
 * Wooden Mirror (1999): [http://www.smoothware.com/danny/woodenmirror.html](http://www.smoothware.com/danny/woodenmirror.html)
 * PomPom Mirror (2015): [http://www.bitforms.com/rozin/pompom-mirror](http://www.bitforms.com/rozin/pompom-mirror)
 * Penguins Mirror (2015): [http://www.bitforms.com/rozin/penguins-mirror](http://www.bitforms.com/rozin/penguins-mirror)
