@@ -21,11 +21,11 @@ And [resources.](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Res
 * [Week 7 (10/11)](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Assignment-07)
 * [Week 8 (10/18)](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Assignment-08)
 * [Week 9 (10/25)](https://github.com/adefelice/DDA617_Languages_FALL2017/wiki/Assignment-09)
-* Week 10 (11/1) In Class
+* Week 10 (11/1)
 * Week 10 (11/8)
 * Week 11 (11/15)
 * Final Project
-* Week 12 (11/22) In Class
+* Week 12 (11/22)
 * Week 13 (11/29)
 * Week 14 (12/6)
 * Week 15 (12/13)
