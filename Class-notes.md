@@ -110,3 +110,21 @@ http://www.lozano-hemmer.com/voice_array.php
 
 Keep Calm and Tickle the Dog (2014), by Raven Kwok   
 https://www.openprocessing.org/sketch/167470
+
+# (WEEK 10 - 11/1)
+**## VIDEO MIRRORS**
+
+**Daniel Rozin: ** 
+* Wooden Mirror (1999): [http://www.smoothware.com/danny/woodenmirror.html](http://www.smoothware.com/danny/woodenmirror.html)
+* PomPom Mirror (2015): [http://www.bitforms.com/rozin/pompom-mirror](http://www.bitforms.com/rozin/pompom-mirror)
+* Penguins Mirror (2015): [http://www.bitforms.com/rozin/penguins-mirror](http://www.bitforms.com/rozin/penguins-mirror)
+
+**Rafael Lozano Hemmer:**
+* Eye Contact (2006): [http://www.lozano-hemmer.com/eye_contact.php](http://www.lozano-hemmer.com/eye_contact.php)
+* Subtitled Public (2005): [http://www.lozano-hemmer.com/subtitled_public.php](http://www.lozano-hemmer.com/subtitled_public.php)
+* Paparrazi Bots (2009), By Ken Rinaldo: [http://www.kenrinaldo.com/videos/?video_id=170](http://www.kenrinaldo.com/videos/?video_id=170)
+
+* Shadow (2003), by Zack Booth Simpson and Adam Frank: [https://youtu.be/plNDHfzTBn0](https://youtu.be/plNDHfzTBn0)
+
+* Entangled (2015), by Camille Utterback: [http://camilleutterback.com/projects/entangled/](http://camilleutterback.com/projects/entangled/)
+
