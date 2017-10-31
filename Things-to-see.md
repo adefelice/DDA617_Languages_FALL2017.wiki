@@ -5,12 +5,7 @@
 YUKI MATSUEDA: ”Super Ordinary"   
 September 21 - November 19, 2017   
 BLANK SPACE | 30 Gansevoort Street, New York   
-[http://www.blankspaceart.com/](http://www.blankspaceart.com/)
-
-Luhring Augustine Gallery Chelsea    
-Ghosts and UFOs: Projections for Well-Lit Spaces, an exhibition by the American artist Tom Friedman   
-September 8 - October 28, 2017 | Opening: Thursday, September 7, 6-8p   
-[http://www.luhringaugustine.com/exhibitions/tom-friedman3](http://www.luhringaugustine.com/exhibitions/tom-friedman3)   
+[http://www.blankspaceart.com/](http://www.blankspaceart.com/)   
 
 Identity 0.0   
 Made in NY Media Center   
@@ -46,6 +41,11 @@ OPENING RECEPTION: Saturday, October 21st from 6-10PM
 1030 Metropolitan Avenue in Brooklyn   
 [http://transfergallery.com/speculative-fetish-faith-holland/ ](http://transfergallery.com/speculative-fetish-faith-holland/ )   
 
+Yayoi Kusama: Festival of Life   
+Date & Time: November 2 - December 16, 2017   
+Location:  David Zwirner, 525 & 533 West 19th Street, New York   
+[https://www.davidzwirner.com/exhibitions/yayoi-kusama   ](https://www.davidzwirner.com/exhibitions/yayoi-kusama   )
+
 ## Keep checking back at:
 
 * The New Museum :: http://www.newmuseum.org/exhibitions/upcoming
@@ -69,7 +69,21 @@ The Immersion Room, Process Lab, Ongoing at Cooper Hewitt, $7 student admission
 
 ## EVENTS
 
-CityTech Gravesend Inn Haunted House
-October 19-31, 2017 [(see schedule here)](https://www.citytechtheatreworks.org/gravesendinn/).
-at Vorhees Theatre
-$5 student tickets
+CityTech Gravesend Inn Haunted House   
+October 19-31, 2017 [(see schedule here)](https://www.citytechtheatreworks.org/gravesendinn/).   
+at Vorhees Theatre   
+$5 student tickets   
+
+Video Art and Experimental Film Festival (VAEFF) 2017   
+[http://videoart.net/  ](http://videoart.net/  ) 
+Date & Time: November 9th - 11th   
+
+Locations:   
+
+Tribeca Film Center (November 10th)   
+375 Greenwich St, New York, NY 10013 (Between North Moore Street and Franklin Street).   
+
+Downtown Community Television Center (DCTV) (November 9th and 11th)
+87 Lafayette St, New York, NY 10013   
+Tickets can be found here: [http://videoart.net/tickets-vaeff-2017/   ](http://videoart.net/tickets-vaeff-2017/   )
+Student 50% off discount code: PRATTSTUDENT
