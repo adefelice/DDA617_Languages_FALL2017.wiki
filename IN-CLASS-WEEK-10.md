@@ -1,4 +1,4 @@
-## IN CLASS WEEK 10 :: The Class-ics Remix
+## IN CLASS WEEK 10 :: "In-Class Classes"
 
 Here is your mission for class today:
 
@@ -10,7 +10,7 @@ Here is your mission for class today:
 
 1. Attribution: As a comment at the top of your sketch, attribute the original Class to your partner. Note the method(s) you added to it, along with any other alterations to the Class. Note in the title of the new sketch and add both partners' names.
 
-1. COMPLETE BY 7PM TONIGHT !! Push the sketch YOUR OWN GitHub Repos as “Classics_yourName”
+1. COMPLETE and UPLOAD BY 7PM TONIGHT !! Push the sketch YOUR OWN GitHub Repos as “InClassClasses_yourName”
 
 FOR REFERENCE WHILE YOU WORK, CHECK OUT THIS LESSON ON OOP to gain a reminder its basic concepts: [https://docs.oracle.com/javase/tutorial/java/concepts/](https://docs.oracle.com/javase/tutorial/java/concepts/)
 Lesson: Object-Oriented Programming Concepts
