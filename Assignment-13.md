@@ -1,0 +1,1 @@
+December 6 - demo #2 (present project progress) / portfolio of semester work due (minus final projects)
