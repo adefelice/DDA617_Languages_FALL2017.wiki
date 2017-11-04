@@ -128,3 +128,6 @@ https://www.openprocessing.org/sketch/167470
 
 * Entangled (2015), by Camille Utterback: [http://camilleutterback.com/projects/entangled/](http://camilleutterback.com/projects/entangled/)
 
+# (WEEKS 11 & 12 - 11/8-11/15)
+## Video & Sound
+[Click here to download media for Weeks 11 & 12](https://www.dropbox.com/sh/zrb300fafvx07fx/AADV9HBLWA1ghb7FzwTB4_sAa?dl=0)
