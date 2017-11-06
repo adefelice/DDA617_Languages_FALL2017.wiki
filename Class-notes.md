@@ -130,4 +130,8 @@ https://www.openprocessing.org/sketch/167470
 
 # (WEEKS 11 & 12 - 11/8-11/15)
 ## Video & Sound
-[Click here to download media for Weeks 11 & 12](https://www.dropbox.com/sh/zrb300fafvx07fx/AADV9HBLWA1ghb7FzwTB4_sAa?dl=0)
+[Click here to download media for in class Weeks 11 & 12](https://www.dropbox.com/sh/zrb300fafvx07fx/AADV9HBLWA1ghb7FzwTB4_sAa?dl=0)   
+**Links to Computer Vision:**
+* Golan Levin and Collaborators: Essays and Statements - [http://www.flong.com/texts/essays/essay_cvad/ ](http://www.flong.com/texts/essays/essay_cvad/   )
+* Image Processing and Computer Vision, By Golan Levin -
+ [http://openframeworks.cc/ofBook/chapters/image_processing_computer_vision.html](http://openframeworks.cc/ofBook/chapters/image_processing_computer_vision.html)
