@@ -135,3 +135,16 @@ https://www.openprocessing.org/sketch/167470
 * Golan Levin and Collaborators: Essays and Statements - [http://www.flong.com/texts/essays/essay_cvad/ ](http://www.flong.com/texts/essays/essay_cvad/   )
 * Image Processing and Computer Vision, By Golan Levin -
  [http://openframeworks.cc/ofBook/chapters/image_processing_computer_vision.html](http://openframeworks.cc/ofBook/chapters/image_processing_computer_vision.html)
+
+## Shiffman's THE CODING TRAIN:
+* 11.5: Computer Vision: Color Tracking - Processing Tutorial   
+[https://www.youtube.com/watch?v=nCVZHROb_dE](https://www.youtube.com/watch?v=nCVZHROb_dE)
+
+* 11.6: Computer Vision: Motion Detection - Processing Tutorial   
+[https://www.youtube.com/watch?v=QLHMtE5XsMs](https://www.youtube.com/watch?v=QLHMtE5XsMs)
+
+* 11.7: Computer Vision: Blob Detection - Processing Tutorial   
+[https://www.youtube.com/watch?v=ce-2l2wRqO8](https://www.youtube.com/watch?v=ce-2l2wRqO8)  
+
+## RESPOSITORY:  
+[https://github.com/CodingTrain/Rainbow-Code](https://github.com/CodingTrain/Rainbow-Code)
