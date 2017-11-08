@@ -1,6 +1,6 @@
 # Assignment: Final Project (Weeks 12 through 16 (11/15 - 12/13)
 
-**Final Project Proposals (due Wednesday, November 8)**
+**Final Project Proposals (due Wednesday, November 15)**
 
 ## **Final Projects must:**
 * Use Processing or p5.js.
