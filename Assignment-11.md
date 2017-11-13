@@ -8,9 +8,9 @@ There are more methods available in Minim, and I prefer to work with this librar
 Import the Minim library and look at the examples.
 
 **Minim Reference:**
-About: http://code.compartmental.net/minim/javadoc/
-Class Summary: http://code.compartmental.net/minim/javadoc/
-AudioPlayer Class: http://code.compartmental.net/minim/javadoc/
+About: http://code.compartmental.net/minim/javadoc/   
+Class Summary: http://code.compartmental.net/minim/javadoc/   
+Core: [http://code.compartmental.net/minim/](http://code.compartmental.net/minim/)
 
 **Notes on Minim:**
 isPlaying() and isLooping() are boolean methods, helpful for detecting when a clip is or is not playing.
