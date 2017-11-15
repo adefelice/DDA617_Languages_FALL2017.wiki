@@ -148,3 +148,18 @@ https://www.openprocessing.org/sketch/167470
 
 ## RESPOSITORY:  
 [https://github.com/CodingTrain/Rainbow-Code](https://github.com/CodingTrain/Rainbow-Code)
+
+/////////////////////////
+### Intro to p5.js, sublime, and presenting sketches on the web:   
+This is the one to use if a browser is your platform of choice.   
+p5.js is a modern day reinterpretation of Processing for the web using JS, HTML, and CSS.
+
+1.	Go to: [https://p5js.org/](https://p5js.org/)
+2.      Download p5.js complete
+3.	In the “Learn” page: WATCH “Hello” video
+4.	Next > “Getting started” page
+5.	Open the folder in the complete download and start inside empty index and .js file
+6.	You need a Code editor - any choice is fine but Sublime Text 2 is good [http://www.sublimetext.com/2](http://www.sublimetext.com/2)
+
+Transitioning and new definitions
+[https://github.com/processing/p5.js/wiki/Processing-transition](https://github.com/processing/p5.js/wiki/Processing-transition)
