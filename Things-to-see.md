@@ -1,11 +1,9 @@
 # _THINGS TO SEE:_
 
-### **EXHIBITS**
+THE CURRENT IS BACK ON WITH AN INTERESTING NEW PROJECT ABOUT HOW THE INFLUENCE OF TECHNOLOGY IS IMPACTING PARTICIPATION IN MUSEUM EXHIBITIONS:
+[https://d.rip/thecurrent](https://d.rip/thecurrent)
 
-YUKI MATSUEDA: ”Super Ordinary"   
-September 21 - November 19, 2017   
-BLANK SPACE | 30 Gansevoort Street, New York   
-[http://www.blankspaceart.com/](http://www.blankspaceart.com/)   
+### **EXHIBITS**
 
 Identity 0.0   
 Made in NY Media Center   
@@ -51,7 +49,6 @@ Location:  David Zwirner, 525 & 533 West 19th Street, New York
 * The New Museum :: http://www.newmuseum.org/exhibitions/upcoming
 * Microscope Gallery
 * Tanya Bonakdar Gallery, 521 West 21st Street, New York, NY  10011 :: http://www.tanyabonakdargallery.com/exhibitions/
-* The Current :: http://www.current.mu/
 * Eyebeam :: http://eyebeam.org/
 * http://www.culturehub.org/events/
 * http://rhizome.org/events/
@@ -66,24 +63,3 @@ Artport is the Whitney Museum's portal to Internet art and an online gallery spa
 Addie Wagenknecht's Believe me, July 11, 2017–
 
 The Immersion Room, Process Lab, Ongoing at Cooper Hewitt, $7 student admission
-
-## EVENTS
-
-CityTech Gravesend Inn Haunted House   
-October 19-31, 2017 [(see schedule here)](https://www.citytechtheatreworks.org/gravesendinn/).   
-at Vorhees Theatre   
-$5 student tickets   
-
-Video Art and Experimental Film Festival (VAEFF) 2017   
-[http://videoart.net/  ](http://videoart.net/  ) 
-Date & Time: November 9th - 11th   
-
-Locations:   
-
-Tribeca Film Center (November 10th)   
-375 Greenwich St, New York, NY 10013 (Between North Moore Street and Franklin Street).   
-
-Downtown Community Television Center (DCTV) (November 9th and 11th)
-87 Lafayette St, New York, NY 10013   
-Tickets can be found here: [http://videoart.net/tickets-vaeff-2017/   ](http://videoart.net/tickets-vaeff-2017/   )
-Student 50% off discount code: PRATTSTUDENT
