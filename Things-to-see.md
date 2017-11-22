@@ -4,6 +4,13 @@ THE CURRENT IS BACK ON WITH "DRIP", AND AN INTERESTING NEW PROJECT ABOUT HOW THE
 [https://d.rip/thecurrent](https://d.rip/thecurrent)
 
 ### **EXHIBITS**
+Claudia Hart: The Flower Matrix   
+November 30th through January 28th, 2018   
+OPENING RECEPTION: Thursday, November 30th from 6 – 8PM   
+LOCATION: Wallplay’s VR Speakeasy inside Gallery 151 in Chelsea   
+245 West 14th Street   
+New York, NY 10011   
+[http://transfergallery.com/claudia-hart-the-flower-matrix/](http://transfergallery.com/claudia-hart-the-flower-matrix/)
 
 Identity 0.0   
 Made in NY Media Center   
@@ -63,3 +70,12 @@ Artport is the Whitney Museum's portal to Internet art and an online gallery spa
 Addie Wagenknecht's Believe me, July 11, 2017–
 
 The Immersion Room, Process Lab, Ongoing at Cooper Hewitt, $7 student admission
+
+## Events:
+
+Eyebeam Opening Party in new Location   
+November 30, 2017, 8pm – 11pm   
+199 Cook Street   
+Brooklyn, NY, 11206   
+Tickets available through [Kickstarter here](https://www.kickstarter.com/projects/roddy/eyebeams-new-home-building-a-sustainable-space-for)   
+[http://eyebeam.org/events/opening-party-2/](http://eyebeam.org/events/opening-party-2/)
