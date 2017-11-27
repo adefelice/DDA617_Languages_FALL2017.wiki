@@ -163,3 +163,6 @@ p5.js is a modern day reinterpretation of Processing for the web using JS, HTML,
 
 Transitioning and new definitions
 [https://github.com/processing/p5.js/wiki/Processing-transition](https://github.com/processing/p5.js/wiki/Processing-transition)
+
+Setting up a local server:
+[https://github.com/processing/p5.js/wiki/Local-server](https://github.com/processing/p5.js/wiki/Local-server)
