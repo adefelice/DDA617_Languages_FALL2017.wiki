@@ -27,7 +27,7 @@ Add proposals to GitHub as a new page called "final project proposal."
 
 ## **Final Portfolios**
 
-* Revisions to past assignments will be accepted until November 29.
+* Revisions to past assignments will be accepted until December 6.
 * Do not delete/replace any of the assignments, but add changes as comments.
 
 ## **Final Project Documentation**
@@ -44,8 +44,8 @@ Add proposals to GitHub as a new page called "final project proposal."
 * November 15 - proposal due
 * November 26 (A Sunday - not a class day) Revised proposal due, after feedback
 * November 29 - demo #1 (present project progress)
-* December 6 - demo #2 (present project progress) / portfolio of semester work due (minus final projects)
-* December 13 - exhibition / final class / and final documentation of the work is due.
+* December 6 - demo #2 (present project progress) Revisions to past assignments due.
+* December 13 - exhibition / final class / and final documentation of the work is due / portfolio of semester work due / 2nd Art Review due.
 
 Think about these dates, and make sure to scale the project so that it can be completed in this time frame!
 
