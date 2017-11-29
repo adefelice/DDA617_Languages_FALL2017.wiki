@@ -164,5 +164,10 @@ p5.js is a modern day reinterpretation of Processing for the web using JS, HTML,
 Transitioning and new definitions
 [https://github.com/processing/p5.js/wiki/Processing-transition](https://github.com/processing/p5.js/wiki/Processing-transition)
 
+# (WEEK 13 - 11/29)
+## Some more P5.js reference
+
 Setting up a local server:
 [https://github.com/processing/p5.js/wiki/Local-server](https://github.com/processing/p5.js/wiki/Local-server)
+
+Be aware that when using Sublime text 2, you may be interrupted/prompted to register your copy by purchasing it. However, you can “ok” through this prompt and continue working/saving sketches without purchasing.
