@@ -171,3 +171,19 @@ Setting up a local server:
 [https://github.com/processing/p5.js/wiki/Local-server](https://github.com/processing/p5.js/wiki/Local-server)
 
 Be aware that when using Sublime text 2, you may be interrupted/prompted to register your copy by purchasing it. However, you can “ok” through this prompt and continue working/saving sketches without purchasing.
+
+# WEEK 15 (12/13)
+## Final Projects and your Repositories: Instructions
+
+1. Your final project in its entirety should be uploaded to your repository in ONE folder titled "FinalProject_yourname". Put all your files associated to your project in this folder, keeping sketch & data folders originally named and organized. 
+
+1. You should have any revised short study sketches uploaded to your repository titled "SS5_revision", "SS6_revision", etc. If you already titled them something else and uploaded them, keep them there and I'll determine them by the upload date and comparison to the older short studies.
+
+1. You should have a new wiki page "Final Project Documentation" completed with all the required information included. 
+
+1. You should have a new Art Review wiki page titled "Art Review 2", and the review completed.
+
+1. All of this is due by the end of tonight - meaning 12 midnight. Any late submissions will have points deducted. No submissions/revisions will be accepted after Friday, 12/15.
+
+Great work and I enjoyed having you all this semester!
+
